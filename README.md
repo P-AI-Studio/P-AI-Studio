@@ -1,20 +1,32 @@
-# PAI Studio
+<p align="center">
+  <a href="https://github.com/P-AI-Studio/PAI-EdgeSPAN">
+    <img src="https://raw.githubusercontent.com/P-AI-Studio/PAI-EdgeSPAN/main/assets/banner_edgespan_v1.png" alt="P.AI Studio — PAI EdgeSPAN v1" width="100%" />
+  </a>
+</p>
 
-Local-first real-time AI video, image, and game media tools built for low latency, temporal stability, and clean output without ringing artifacts.
+<h2 align="center">P.AI Studio</h2>
 
-## Projects
+<p align="center">
+  Local-first generative &amp; enhancement AI for image and video — neural restoration, super-resolution, diffusion workflows, and GPU shaders. Selected public releases.
+</p>
 
-| Project | Domain | Stack | Status |
-| --- | --- | --- | --- |
-| **[PAI-EdgeSPAN](https://github.com/P-AI-Studio/PAI-EdgeSPAN)** | Real-time 2x Super-Resolution & 1x Restoration (Real & Anime) | `mpv` GLSL (`<4ms` @RTX 5070 Ti), WebGL 2, ONNX / TensorRT | v1.0.0 Ready |
-| **P.AI Image Studio** | Standalone local-first desktop AI image workflow | PyTorch, Windows | Private Preview |
+<p align="center">
+  <a href="https://huggingface.co/spaces/P-AI-Studio/PAI-EdgeSPAN-v1-Realistic-Demo"><img src="https://img.shields.io/badge/Live_Demo-Try_in_Browser-00B4D8?style=for-the-badge&logo=huggingface&logoColor=fff" alt="Live Demo" /></a>
+  <a href="https://huggingface.co/P-AI-Studio"><img src="https://img.shields.io/badge/Hugging_Face-P--AI--Studio-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000" alt="Hugging Face" /></a>
+  <a href="https://github.com/P-AI-Studio/PAI-EdgeSPAN/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-181717?style=for-the-badge&logo=github" alt="Release v1.0.0" /></a>
+</p>
 
-## Design Focus
+### Public Release (Live Now)
 
-- **Anti-ringing first:** Bounded edge overshoot (`Halo`) and frame-to-frame stability for live video and interactive games.
-- **Hardware-matched tiers:** Structural re-parameterization (`RepConv` fused at export) from `23.8K` to `920K` desktop parameters.
-- **Zero-dependency browser/NW.js runtime:** Pure WebGL 2 (`RGBA16F`, pre-baked FBOs, 4-MRT) with adaptive `1080p` / `1440p` / `4K` presentation.
+| Project | Description | Runtimes | Links |
+| :--- | :--- | :--- | :--- |
+| **[PAI-EdgeSPAN v1.0](https://github.com/P-AI-Studio/PAI-EdgeSPAN)** | Real-time anti-ringing **2x Super-Resolution** & **1x Restoration** (Realistic & Anime, 20 models) | `mpv` GLSL (`1.26–9.49 ms` @4K), WebGL 2, ONNX / TensorRT | [GitHub](https://github.com/P-AI-Studio/PAI-EdgeSPAN) · [HF Realistic](https://huggingface.co/P-AI-Studio/PAI-EdgeSPAN-v1-Realistic) · [HF Anime](https://huggingface.co/P-AI-Studio/PAI-EdgeSPAN-v1-Anime) · [Live Demos](https://huggingface.co/P-AI-Studio) |
 
-## Licensing
+### Ecosystem In Development
 
-Desktop model weights and shaders are released under **CC-BY-NC-4.0** (with an indie-game grant for bundled WebGL 2 kit weights under \$50,000/yr gross revenue). Engine JavaScript code is licensed under **MIT**. For commercial licensing inquiries, open a GitHub Discussion or contact PAI Studio.
+| Project | Domain | Status |
+| :--- | :--- | :--- |
+| **PAI-EdgeSPAN v2** | Next-generation real-time video & game super-resolution architecture | In Development |
+| **P.AI AI Video Studio** | Local-first Windows desktop AI video enhancement & encoding suite | In Development |
+| **P.AI AI Image Studio** | Local-first Windows desktop generative & restoration image studio | In Development |
+| **P.AI Media Players** | Android & Smart TV native media players with real-time AI shaders | In Development |
